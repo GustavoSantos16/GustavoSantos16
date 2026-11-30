@@ -51,13 +51,16 @@ I work across frontend and mobile development, combining modern technologies, so
 
 ## TECH STACK
 
-<p align="center">
+<div align="center">
+  <p align="center">Frontend</p>
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css&theme=dark&perline=7" alt="Frontend technologies" />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,firebase,java,kotlin&theme=dark&perline=7" alt="Backend and database technologies" />
+  <p align="center">Backend</p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,firebase,java&theme=dark&perline=7" alt="Backend and database technologies" />
   <br /><br />
+  <p align="center">Development tools</p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,jest,androidstudio,netlify&theme=dark&perline=6" alt="Development tools" />
-</p>
+</div>
 
 ---
 
