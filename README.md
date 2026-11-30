@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://gustavosantosjs.netlify.app/">
+  <a href="https://gustavosantosjs.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-F97316?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/gustavo-santos-98096a143/">
+  <a href="https://www.linkedin.com/in/gustavo-santos-98096a143/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
   </a>
 </p>
