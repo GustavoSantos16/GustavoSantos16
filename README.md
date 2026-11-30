@@ -1,16 +1,86 @@
-<img height="42" width="42" src="https://cdn.iconscout.com/icon/free/png-256/ninja-1659490-1410012.png" title="Ninja"><br> 
-## Gustavo dos Santos ##
-  
-  https://gustavosantosjs.netlify.app/
- 
-<div> 
-  <a href="https://www.linkedin.com/in/gustavo-santos-98096a143/" target="blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-   <a href="https://www.instagram.com/gustavosantos.js/" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-  
-</div>
+<!-- HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=F97316&height=220&section=header&text=Gustavo%20dos%20Santos&fontSize=42&fontColor=000&animation=fadeIn" width="100%" alt="Gustavo dos Santos" />
+</p>
 
-<a href="https://github.com/GustavoSantos16" id="link-perfil" style="text-decoration: none !important;"> 
- 
- 
- </a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Developer;JavaScript+%7C+TypeScript;React+%7C+Angular+%7C+React+Native;Building+digital+experiences+with+code" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://gustavosantosjs.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-F97316?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/gustavo-santos-98096a143/">
+    <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+## ABOUT ME
+
+```javascript
+const gustavo = {
+  role: "Full Stack Developer",
+  experience: "8+ years",
+  technologies: [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Angular",
+    "Ionic",
+    "React Native",
+    "Node.js"
+  ],
+  mobile: ["Ionic", "React Native", "Android", "ios"],
+  interests: [
+    "Software Architecture",
+    "Artificial Intelligence",
+    "Scalable Applications",
+    "Technology"
+  ]
+};
+```
+
+I am a Software Developer passionate about building digital products, scalable applications and intuitive user experiences.
+
+I work across frontend and mobile development, combining modern technologies, software architecture and AI-powered tools to create efficient solutions.
+
+---
+
+## TECH STACK
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css&theme=dark&perline=7" alt="Frontend technologies" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,firebase,java,kotlin&theme=dark&perline=7" alt="Backend and database technologies" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jest,androidstudio,netlify&theme=dark&perline=6" alt="Development tools" />
+</p>
+
+---
+
+
+## CONNECT WITH ME
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-santos-98096a143/">
+    <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/gustavosantos.js/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" />
+  </a>
+  <a href="https://gustavosantosjs.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=google-chrome&logoColor=F97316" alt="Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=GustavoSantos16&color=F97316&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=F97316&height=120&section=footer" width="100%" alt="Footer" />
+</p>
