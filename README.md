@@ -26,19 +26,22 @@ const gustavo = {
   experience: "8+ years",
   technologies: [
     "JavaScript",
-    "TypeScript",
     "React",
     "Angular",
-    "Ionic",
     "React Native",
-    "Node.js"
+    "Ionic",
+    "Node.js",
+    "PHP",
+    "HTML",
+    "CSS"
   ],
-  mobile: ["Ionic", "React Native", "Android", "ios"],
+  mobile: ["React Native", "Expo", "Ionic", "Android", "iOS"],
+  backend: ["Node.js", "PHP", "Firebase", "PostgreSQL", "MySQL"],
   interests: [
     "Software Architecture",
     "Artificial Intelligence",
-    "Scalable Applications",
-    "Technology"
+    "App Development",
+    "Scalable Applications"
   ]
 };
 ```
